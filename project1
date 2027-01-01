@@ -1,0 +1,14 @@
+account_holder = "Dipti"
+balance = 10000
+
+print("Welcome to Barclays Bank")
+print("Account Holder:", account_holder)
+print("Current Balance:", balance)
+
+deposit 
+
+lets assume= 2000
+balance = balance + deposit
+
+print("Deposited Amount:", deposit)
+print("Updated Balance:", balance)
