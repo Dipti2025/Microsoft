@@ -5,7 +5,9 @@ print("Welcome to Barclays Bank")
 print("Account Holder:", account_holder)
 print("Current Balance:", balance)
 
-deposit = 2000
+deposit 
+
+lets assume= 2000
 balance = balance + deposit
 
 print("Deposited Amount:", deposit)
